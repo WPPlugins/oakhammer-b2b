@@ -1,0 +1,439 @@
+# Copyright (C) 2026 Oakhammer Software LLC
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Oakhammer B2B for WooCommerce 0.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/oakhammer-b2b\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-10-28T20:48:14+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: oakhammer-b2b\n"
+
+#. Plugin Name of the plugin
+#: oakhammer-b2b.php
+msgid "Oakhammer B2B for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: oakhammer-b2b.php
+msgid "https://www.oakhammersoftware.com/b2b/"
+msgstr ""
+
+#. Description of the plugin
+#: oakhammer-b2b.php
+msgid "Wholesale pricing for WooCommerce: a wholesale customer role, wholesale prices per product or variation (fixed or % off retail), hidden prices for guests, and a wholesale minimum order. Add-on plans add cost-based pricing, margin floors, dealer applications, quotes and net terms."
+msgstr ""
+
+#. Author of the plugin
+#: oakhammer-b2b.php
+msgid "Oakhammer Software LLC"
+msgstr ""
+
+#. Author URI of the plugin
+#: oakhammer-b2b.php
+msgid "https://www.oakhammersoftware.com"
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/admin/class-ohb2b-admin-help.php:50
+#, php-format
+msgid "%s help & feedback"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:62
+msgid "Docs"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:63
+msgid "Help & feedback"
+msgstr ""
+
+#. translators: %s: plugin name
+#: includes/admin/class-ohb2b-admin-help.php:87
+#, php-format
+msgid "%s: help & feedback"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:91
+msgid "Guides"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:93
+msgid "User guide: wholesale role, wholesale prices, guest prices, minimum order"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:94
+msgid "Pro: roles, cost-based pricing, margin floors, quantity breaks, dealer applications"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:95
+msgid "Business: quotes and net terms"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:96
+msgid "Developers: hooks, the cost resolver, WP-CLI"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:97
+msgid "Bug rewards: a free month for bugs we can confirm"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:99
+msgid "Quick start"
+msgstr ""
+
+#. translators: %s: link to the settings tab
+#: includes/admin/class-ohb2b-admin-help.php:105
+#, php-format
+msgid "Choose guest price hiding and the wholesale minimum order in %s."
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:106
+msgid "WooCommerce → Settings → B2B"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:110
+msgid "Edit a customer and set their role to \"Wholesale customer\"."
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:111
+msgid "Edit a product, open the B2B tab and set the wholesale price (fixed, or % off retail)."
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-help.php:112
+msgid "Log in as that customer to check: the wholesale price shows on the product page, cart and checkout."
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:46
+#: includes/admin/class-ohb2b-admin-product.php:242
+#: includes/admin/class-ohb2b-settings-page.php:21
+msgid "B2B"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:76
+msgid "Customer role"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:76
+msgid "Price rule"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:76
+msgid "Value"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:76
+msgid "Price now (qty 1)"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:82
+msgid "— Use next level —"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:88
+msgid "Cost-based (needs Pro — not applied)"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:90
+msgid "price, % or markup"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:113
+msgid "variation rule"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:114
+msgid "product rule"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:115
+msgid "category rule"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:116
+msgid "role default"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:117
+msgid "store default"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:118
+msgid "retail price"
+msgstr ""
+
+#. translators: %s: margin percent
+#: includes/admin/class-ohb2b-admin-product.php:124
+#, php-format
+msgid "%s%% margin"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:127
+msgid "raised to margin floor"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:149
+#: includes/admin/class-ohb2b-admin-product.php:245
+msgid "Cost"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:151
+msgid "Your cost for this item. Used for cost-based wholesale prices and margin checks. Only shown when no other cost source (BOM Pricing, WooCommerce cost of goods) has a cost."
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:158
+msgid "Wholesale prices"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:159
+msgid "Applies to every variation that has no rule of its own. Set variation rules on the Variations tab."
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:159
+msgid "Fixed price: what B2B customers pay. % off retail: discount from the regular price. Leave a role on \"Use next level\" to fall back to the category, role or store default."
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-product.php:245
+msgid "Same as parent"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-users.php:52
+msgid "B2B role"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-users.php:52
+msgid "None — retail prices"
+msgstr ""
+
+#: includes/admin/class-ohb2b-admin-users.php:52
+msgid "Change it with the Role setting above."
+msgstr ""
+
+#: includes/admin/class-ohb2b-settings-page.php:36
+msgid "General"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:63
+msgid "Bug report"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:64
+msgid "Feature request"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:65
+msgid "Question"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:113
+msgid "Please list the steps to reproduce the problem."
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:116
+msgid "Please enter the email address we should reply to. We need it to confirm the report and send any reward."
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:120
+msgid "Please add some details."
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:123
+msgid "That email address doesn't look right."
+msgstr ""
+
+#. translators: %s: report ID
+#: includes/class-ohb2b-feedback.php:369
+#, php-format
+msgid "Thanks, your report was sent. Your report ID is %s. We'll reply within one business day."
+msgstr ""
+
+#. translators: %s: report ID
+#: includes/class-ohb2b-feedback.php:377
+#, php-format
+msgid "This site could not send email. Use the button to send report %s from your own email app instead."
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:380
+msgid "Open in my email app"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:382
+msgid "Please fix the highlighted fields and send again."
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:386
+msgid "Report a bug, suggest a feature or ask a question"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:390
+msgid "What is this?"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:399
+msgid "Bug reports we can confirm earn a free month."
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:400
+msgid "See the rules"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:403
+msgid "Steps to reproduce"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:403
+msgid "1. Go to ...  2. Click ...  3. ..."
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:404
+msgid "What you expected to happen"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:405
+msgid "What happened instead"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:405
+msgid "Include any error message you saw."
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:409
+msgid "Details"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:409
+msgid "For a feature: what would it let you do? For a question: what are you trying to do?"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:412
+msgid "Your email (we reply here)"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:417
+msgid "Include diagnostic info (helps us reproduce bugs)"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:420
+msgid "What diagnostic info includes"
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:426
+msgid "No customer, order or product data, and no license or API keys, are sent."
+msgstr ""
+
+#: includes/class-ohb2b-feedback.php:428
+msgid "Send to Oakhammer"
+msgstr ""
+
+#: includes/class-ohb2b-guest.php:50
+#: includes/class-ohb2b-install.php:21
+#: includes/class-ohb2b-settings.php:59
+msgid "Log in to see prices"
+msgstr ""
+
+#: includes/class-ohb2b-guest.php:165
+msgid "Read more"
+msgstr ""
+
+#: includes/class-ohb2b-install.php:43
+msgid "Wholesale customer"
+msgstr ""
+
+#. translators: 1: minimum amount, 2: current subtotal
+#: includes/class-ohb2b-min-order.php:69
+#, php-format
+msgid "Wholesale orders have a minimum of %1$s (before tax and shipping). Your cart is %2$s."
+msgstr ""
+
+#: includes/class-ohb2b-pricing.php:72
+msgid "Fixed price"
+msgstr ""
+
+#: includes/class-ohb2b-pricing.php:73
+msgid "% off retail"
+msgstr ""
+
+#: includes/class-ohb2b-settings.php:45
+msgid "Wholesale customers get the role \"Wholesale customer\" (Users → edit user). Set wholesale prices on each product or variation in the B2B tab of the product editor."
+msgstr ""
+
+#: includes/class-ohb2b-settings.php:49
+msgid "Hide prices from guests"
+msgstr ""
+
+#: includes/class-ohb2b-settings.php:50
+msgid "Visitors who are not logged in see a message instead of prices and can't add to cart."
+msgstr ""
+
+#: includes/class-ohb2b-settings.php:56
+msgid "Message instead of price"
+msgstr ""
+
+#: includes/class-ohb2b-settings.php:62
+msgid "Wholesale minimum order"
+msgstr ""
+
+#: includes/class-ohb2b-settings.php:63
+msgid "Cart subtotal (before tax and shipping) a B2B customer must reach to check out. Leave empty for no minimum."
+msgstr ""
+
+#: includes/class-ohb2b-settings.php:72
+msgid "Notification email"
+msgstr ""
+
+#: includes/class-ohb2b-settings.php:73
+msgid "Where B2B notifications go (applications, quote requests). Defaults to the site admin email."
+msgstr ""
+
+#: includes/class-ohb2b-settings.php:81
+msgid "Remove data on delete"
+msgstr ""
+
+#: includes/class-ohb2b-settings.php:82
+msgid "When the plugin is deleted, also delete its settings, wholesale prices, costs, customer B2B details and quotes. Wholesale customers become regular customers."
+msgstr ""
+
+#: includes/functions.php:38
+msgid "Wholesale"
+msgstr ""
+
+#: includes/functions.php:121
+msgid "from BOM Pricing"
+msgstr ""
+
+#: includes/functions.php:123
+msgid "from WooCommerce cost of goods"
+msgstr ""
+
+#: includes/functions.php:125
+msgid "from the B2B cost field"
+msgstr ""
+
+#: includes/functions.php:127
+msgid "no cost — margin not checked"
+msgstr ""
+
+#: includes/functions.php:139
+msgid "No cost — margin not checked"
+msgstr ""
+
+#. translators: 1: formatted cost, 2: where it came from
+#: includes/functions.php:142
+#, php-format
+msgid "Cost %1$s · %2$s"
+msgstr ""
+
+#. translators: %s: plugin name
+#: oakhammer-b2b.php:97
+#, php-format
+msgid "%s needs WooCommerce to be installed and active."
+msgstr ""
+
+#: oakhammer-b2b.php:153
+msgid "Settings"
+msgstr ""
